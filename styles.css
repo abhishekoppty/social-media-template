@@ -1,0 +1,193 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f1f1;
+  margin: 0;
+}
+
+.navbar {
+  background: #607d8b;
+  color: white;
+  display: flex;
+  padding: 10px 20px;
+}
+
+.nav-icons{
+  margin-left: 30px;
+}
+
+.nav-right{
+  margin-left: auto;
+}
+.nav-right i {
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.small-avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.left { 
+  width: 25%;
+}
+
+.center { 
+  width: 50%; 
+}
+
+.right { 
+  width: 25%; 
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.profile {
+  text-align: center;
+}
+
+.profile-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.menu p {
+  background: #78909c;
+  color: white;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+.interests span {
+  background: #ddd;
+  padding: 5px;
+  margin: 3px;
+  display: inline-block;
+}
+
+.post-box {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.post-header h4 {
+  margin-left: 10px;
+}
+
+.post-header span {
+  color: gray;
+  margin-left: auto;
+}
+
+.post-images {
+  display: flex;
+  gap: 10px;
+}
+
+.post-images img {
+  width: 50%;
+}
+
+.post-img {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.actions button {
+  background: #607d8b;
+  color: white;
+  border: none;
+  padding: 8px;
+  margin-top: 10px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.event img {
+  width: 100%;
+}
+
+.friend-avatar {
+  width: 100%;
+  border-radius: 50%;
+}
+
+.friend-actions {
+  display: flex;
+}
+
+.accept {
+  background: rgb(109, 236, 109);
+  flex: 1;
+}
+
+.reject {
+  background: rgb(243, 95, 95);
+  flex: 1;
+}
+
+.bottom-icon {
+  text-align: center;
+  font-size: 30px;
+}
+
+.info-box {
+  background: #dfe5e8;
+  padding: 15px;
+}
+
+.close-btn {
+  background: #becbd2;
+  width: 28px;
+  height: 28px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+
+.close-btn i {
+  font-size: 14px;
+  color: #333;
+}
+
+.close-btn:hover {
+  background: #607d8b;
+}
+
+.close-btn:hover i {
+  color: white;
+}
+
+.status-text {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 3px;
+  background: #fff;
+}
+
+.center-text{
+  color:#d8cbcb;
+}
